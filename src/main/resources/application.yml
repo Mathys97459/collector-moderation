@@ -53,3 +53,14 @@ logging:
   structured:
     format:
       console: ${LOG_FORMAT:ecs}
+
+moderation:
+  regles:
+    longueur-min-description: 30
+    prix-max: 100000
+    mots-interdits:
+      - contrefaçon
+      - réplique
+      - copie
+      - faux
+      - ivoire
